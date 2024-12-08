@@ -6,8 +6,8 @@ Welcome to the Bank App for SETU! This project is designed to provide a simple a
 - User authentication (registration/login)
 - Account management
 - Account Status
-- Fund transfers
-- Expense tracking
+- Separate administration panel
+- Searching user by name 
 
 ## Navigation
 - [Getting Started](Getting-Started)
