@@ -13,5 +13,3 @@ Welcome to the Bank App for SETU! This project is designed to provide a simple a
 - [Getting Started](Getting-Started)
 - [Features](Features)
 - [Database Design](Database-Design)
-- [Contributing](Contributing)
-- [FAQs](FAQs)
